@@ -46,8 +46,12 @@
 </tr>
 </table>
 
+## 社区 / Community
+
+**QQ 群 / QQ Group**　`1101685829`　·　[GitHub · acan](https://github.com/Acanddd)
+
 > **安装提示 / Installation**  
 > 同乘 Full 1.3.5 已包含 Draco 骑乘资源。单独使用 Draco 时，只需下载 Draco 玩家包。  
 > Ride Together Full 1.3.5 includes Draco riding. For riding alone, install only the Draco ZIP.
 
-[acan · GameBanana](https://gamebanana.com/members/6058547)　·　[GitHub](https://github.com/Acanddd)
+[acan · GameBanana](https://gamebanana.com/members/6058547)
