@@ -6,10 +6,10 @@
 <tr>
 <td colspan="2" valign="top">
 <a href="https://gamebanana.com/mods/740639"><img src="https://images.gamebanana.com/img/ss/mods/6af8bf45a01e7.jpg" width="960" alt="Ride Together | 载具同乘"></a><br>
-<sub>01　/　DRIVING　 ·　v1.3.6</sub>
+<sub>01　/　DRIVING　 ·　v1.3.7</sub>
 <h3><a href="https://gamebanana.com/mods/740639">Ride Together | 载具同乘</a></h3>
 用当前角色驾驶，按车辆保存乘员、座位和时装。<br><sub>Drive as your current character and save a crew and outfits for each vehicle.</sub><br><br>
-<strong><a href="https://github.com/Acanddd/RideTogether/releases/download/v1.3.6/RideTogether-Full-1.3.6.zip">↓ 下载 ZIP</a></strong>　·　<a href="https://github.com/Acanddd/RideTogether">安装 / Guide</a>　·　<a href="https://gamebanana.com/mods/740639">GameBanana</a>
+<strong><a href="https://github.com/Acanddd/RideTogether/releases/download/v1.3.7/RideTogether-Full-1.3.7.zip">↓ 下载 ZIP</a></strong>　·　<a href="https://github.com/Acanddd/RideTogether">安装 / Guide</a>　·　<a href="https://gamebanana.com/mods/740639">GameBanana</a>
 </td>
 </tr>
 <tr>
@@ -51,7 +51,7 @@
 **QQ 群 / QQ Group**　`1101685829`　·　[Discord](https://discord.gg/4UDNPykQBQ)　·　[GitHub · acan](https://github.com/Acanddd)
 
 > **安装提示 / Installation**  
-> 同乘 Full 1.3.6 已包含 Draco 骑乘资源。单独使用 Draco 时，只需下载 Draco 玩家包。  
-> Ride Together Full 1.3.6 includes Draco riding. For riding alone, install only the Draco ZIP.
+> 同乘 Full 1.3.7 已包含 Draco 骑乘资源。单独使用 Draco 时，只需下载 Draco 玩家包。  
+> Ride Together Full 1.3.7 includes Draco riding. For riding alone, install only the Draco ZIP.
 
 [acan · GameBanana](https://gamebanana.com/members/6058547)
