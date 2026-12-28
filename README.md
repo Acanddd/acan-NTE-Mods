@@ -44,6 +44,15 @@
 <strong><a href="https://github.com/Acanddd/918-Spyder-Roof/releases/download/v1.2/SpyderRoof_CN16_1.2.zip">↓ 下载 ZIP</a></strong>　·　<a href="https://github.com/Acanddd/918-Spyder-Roof">安装 / Guide</a>　·　<a href="https://gamebanana.com/mods/743445">GameBanana</a>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="./Celestial-Tide/Celestial_Tide.gif"><img src="./Celestial-Tide/Celestial_Tide.gif" width="960" alt="Celestial Tide | 星潮 · Taycan Turbo GT 夜间动态涂装预览"></a><br>
+<sub>06　/　ANIMATED LIVERY　 ·　PREVIEW</sub>
+<h3>Porsche Taycan Turbo GT — Celestial Tide「星潮」</h3>
+星月在引擎盖上旋转，流星掠过车顶，银河沿车身起伏。动态完整版免费。<br><sub>A crescent moon and star turn on the hood, a meteor crosses the roof, and waves of starlight ripple along the sides. The full animated livery is free.</sub><br><br>
+<strong><a href="https://raw.githubusercontent.com/Acanddd/acan-NTE-Mods/main/Celestial-Tide/Celestial_Tide.gif">动态预览 / GIF</a></strong>　·　<a href="https://raw.githubusercontent.com/Acanddd/acan-NTE-Mods/main/Celestial-Tide/Celestial_Tide.png">高清截图 / PNG</a>
+</td>
+</tr>
 </table>
 
 ## 社区 / Community
